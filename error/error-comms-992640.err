@@ -1,0 +1,13 @@
+2025-09-29 06:35:51.142717: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory
+2025-09-29 06:35:51.142792: I tensorflow/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+2025-09-29 06:35:54.624678: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcuda.so.1
+2025-09-29 06:35:54.636270: E tensorflow/stream_executor/cuda/cuda_driver.cc:328] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+2025-09-29 06:35:54.636298: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:163] no NVIDIA GPU device is present: /dev/nvidia0 does not exist
+2025-09-29 06:35:54.636618: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Traceback (most recent call last):
+  File "run_scgist_0928.py", line 27, in <module>
+    gist.train_model(adata, label_column, verbose=0, epochs=200, train_mask=train_mask, val_mask=val_mask)
+  File "/data/users1/dkim195/scGIST/scGIST/scGIST.py", line 104, in train_model
+    y_train = y[train_mask]
+TypeError: only integer scalar arrays can be converted to a scalar index

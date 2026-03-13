@@ -1,0 +1,24 @@
+2025-09-29 06:17:50.259858: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory
+2025-09-29 06:17:50.259927: I tensorflow/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+2025-09-29 06:17:54.123271: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcuda.so.1
+2025-09-29 06:17:54.133329: E tensorflow/stream_executor/cuda/cuda_driver.cc:328] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+2025-09-29 06:17:54.133430: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:163] no NVIDIA GPU device is present: /dev/nvidia0 does not exist
+2025-09-29 06:17:54.133981: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /data/users1/dkim195/miniconda3/envs/scGIST/lib/python3.7/site-packages/tensorflow/python/ops/array_ops.py:5049: calling gather (from tensorflow.python.ops.array_ops) with validate_indices is deprecated and will be removed in a future version.
+Instructions for updating:
+The `validate_indices` argument has no effect. Indices are always validated on CPU and never validated on GPU.
+2025-09-29 06:17:55.113303: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:176] None of the MLIR Optimization Passes are enabled (registered 2)
+2025-09-29 06:17:55.138737: I tensorflow/core/platform/profile_utils/cpu_utils.cc:114] CPU Frequency: 1996215000 Hz
+Traceback (most recent call last):
+  File "run_scgist_0928.py", line 37, in <module>
+    accuracy, f1 = test_classifier(adata_test, label_column, markers=markers_indices)
+  File "/data/users1/dkim195/scGIST/scGIST/utility.py", line 99, in test_classifier
+    X, y, test_size=0.3, random_state=33, stratify=y
+  File "/data/users1/dkim195/miniconda3/envs/scGIST/lib/python3.7/site-packages/sklearn/model_selection/_split.py", line 2441, in train_test_split
+    train, test = next(cv.split(X=arrays[0], y=stratify))
+  File "/data/users1/dkim195/miniconda3/envs/scGIST/lib/python3.7/site-packages/sklearn/model_selection/_split.py", line 1600, in split
+    for train, test in self._iter_indices(X, y, groups):
+  File "/data/users1/dkim195/miniconda3/envs/scGIST/lib/python3.7/site-packages/sklearn/model_selection/_split.py", line 1941, in _iter_indices
+    "The least populated class in y has only 1"
+ValueError: The least populated class in y has only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2.
